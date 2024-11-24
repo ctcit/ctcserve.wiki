@@ -36,7 +36,8 @@ You should see output like this:
 NAME                   IMAGE                   COMMAND                  SERVICE      CREATED         STATUS         PORTS
 ctcserve-db-1          mysql:5.7               "docker-entrypoint.s…"   db           3 minutes ago   Up 3 minutes   0.0.0.0:3306->3306/tcp, :::3306->3306/tcp
 ctcserve-webserver-1   ctcserve                "docker-php-entrypoi…"   webserver    3 minutes ago   Up 3 minutes   0.0.0.0:80->80/tcp, :::80->80/tcp, 0.0.0.0:443->443/tcp, :::443->443/tcp
-phpmyadmin             phpmyadmin/phpmyadmin   "/run.sh phpmyadmin"     phpmyadmin   3 minutes ago   Up 3 minutes   9000/tcp, 0.0.0.0:8080->80/tcp, [::]:8080->80/tcp```
+phpmyadmin             phpmyadmin/phpmyadmin   "/run.sh phpmyadmin"     phpmyadmin   3 minutes ago   Up 3 minutes   9000/tcp, 0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+```
 
 There should be three "containers" shown as running - the webserver (`ctcserve-webserver-`), the database (`ctcserve-db-1`) and phpmayadmin (`phpmyadmin`; this is just for developer access to the database and isn't critical). If either the webserver or database container is missing from the list, or the status doesn't say `Up`, try to restart everything with:
 
