@@ -58,14 +58,14 @@ Another option is to restart the server - everything _should_ start up automatic
 sudo reboot
 ```
 
-This will of course discconect you from ssh and you'll need to wait a few minutes for the server to restart before you can connect again.
+This will of course discconect you from ssh and you'll need to wait a few minutes for the server to restart before you can connect again. Sometimes it seems to take the webserver process a few attempts to start up - I haven't been able to figure out why - but leave it 5 minutes if it doesn't come up straight away.
 
 In the past it was sometimes necessary to rebuild the container image sometimes. You can do that by doing
 ```
 dc down
 dc build --no-cache
 ```
-Then running `dc up -d` again as described above.
+Then run`dc up -d` again as described above.
 
 If this doesn't help, take a look at the container logs to see what the problem is:
 
